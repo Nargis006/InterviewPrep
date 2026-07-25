@@ -1,3 +1,31 @@
+## Interview Study Quick Navigation
+
+### Start Here
+
+1. `Master-Study-Index-SystemDesign-DotNet-React.md`
+
+### System Design Quick Revision
+
+1. `SystemDesign/Pattern/HLD/README.md`
+2. `SystemDesign/Pattern/HLD/HLD-Interview-Questions-Answers.md`
+3. `SystemDesign/Pattern/HLD/HLD-Terminology-Glossary.md`
+
+### .NET Quick Revision
+
+1. `.Net interview/03_Architect_Track/README.md`
+2. `.Net interview/03_Architect_Track/Topics/README.md`
+3. `.Net interview/03_Architect_Track/Topics/08_Interview_QA/Quick-Revision.md`
+
+### React Quick Revision
+
+1. `React Interview/01_Architect_Track/README.md`
+2. `React Interview/01_Architect_Track/Topics/README.md`
+3. `React Interview/01_Architect_Track/Topics/07_Interview_QA/Quick-Revision.md`
+
+### Full-Stack Live Project
+
+1. `Live-Project-FullStack-Architect-Blueprint.md`
+
 <details>
 <summary><h1>EF Core Fundamentals</h1></summary>
     

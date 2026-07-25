@@ -1,5 +1,21 @@
 # HLD Notes Index
 
+## Quick Links
+
+1. Start: `00-Start-Here-Learning-Sequence.md`
+2. Glossary: `HLD-Terminology-Glossary.md`
+3. Interview revision: `HLD-Interview-Questions-Answers.md`
+4. Market-priority topics: `HLD-Topics-For-Architect-Roles-2026.md`
+
+## Important Topics First
+
+1. `Distributed-Systems-Fundamentals.md`
+2. `CAP-Theorem.md`
+3. `05-Messaging-Events-Idempotency-Outbox.md`
+4. `Saga-Pattern.md`
+5. `06-Reliability-Resilience-Patterns.md`
+6. `08-Security-Architecture-Zero-Trust.md`
+
 Start here first:
 
 1. `00-Start-Here-Learning-Sequence.md`

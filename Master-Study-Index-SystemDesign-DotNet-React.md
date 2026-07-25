@@ -2,6 +2,18 @@
 
 This file is your single navigation point.
 
+## Quick Revision Links
+
+1. System Design rapid revision:
+   - `SystemDesign/Pattern/HLD/HLD-Interview-Questions-Answers.md`
+   - `SystemDesign/Pattern/HLD/HLD-Terminology-Glossary.md`
+2. .NET rapid revision:
+   - `.Net interview/03_Architect_Track/Topics/README.md`
+   - `.Net interview/03_Architect_Track/Topics/08_Interview_QA/Quick-Revision.md`
+3. React rapid revision:
+   - `React Interview/01_Architect_Track/Topics/README.md`
+   - `React Interview/01_Architect_Track/Topics/07_Interview_QA/Quick-Revision.md`
+
 ## System Design
 
 1. Start: `SystemDesign/Pattern/HLD/00-Start-Here-Learning-Sequence.md`
@@ -22,6 +34,15 @@ This file is your single navigation point.
 ## Full-stack live project
 
 1. `Live-Project-FullStack-Architect-Blueprint.md`
+
+## Most Important Topics (Priority)
+
+1. CAP + consistency trade-offs
+2. Messaging + outbox + idempotency + saga
+3. Security and identity design
+4. Observability + resilience + SLO
+5. Cloud deployment and DR strategy
+6. API design and data modeling
 
 ## How to study each topic fully
 
