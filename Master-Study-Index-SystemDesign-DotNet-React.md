@@ -35,6 +35,11 @@ This file is your single navigation point.
 
 1. `Live-Project-FullStack-Architect-Blueprint.md`
 
+## 8-Week Execution Plan
+
+1. `plan/README.md`
+2. `plan/Week-01-2026-07-25-to-2026-07-31.md`
+
 ## Most Important Topics (Priority)
 
 1. CAP + consistency trade-offs

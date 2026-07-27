@@ -26,6 +26,11 @@
 
 1. `Live-Project-FullStack-Architect-Blueprint.md`
 
+### 8-Week Weekly Plan
+
+1. `plan/README.md`
+2. `plan/Week-01-2026-07-25-to-2026-07-31.md`
+
 <details>
 <summary><h1>EF Core Fundamentals</h1></summary>
     
