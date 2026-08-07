@@ -1,0 +1,2 @@
+// prefix subarray sum is calculated by subtracting the sum of i elements from the sum of j elements. considering i and j as the start and end index of the subarray. The sum of elements from 0 to i is stored in prefixSum[i] and the sum of elements from 0 to j is stored in prefixSum[j]. The sum of elements from i to j is then calculated as prefixSum[j] - prefixSum[i-1].
+//
